@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitsune Store | @vzkay_ke</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glow"></div>
+        <div class="card">
+            <div class="badge-row">
+                <span class="badge">LV. 2800 (MAX)</span>
+                <span class="status">Disponível</span>
+            </div>
+            <h1 class="title">Kitsune <span class="blue">Special</span></h1>
+            <div class="image-box">
+                <img src="print.jpg" alt="Status da Conta">
+            </div>
+            <ul class="specs">
+                <li>🦊 <strong>Kitsune</strong> (Eaten)</li>
+                <li>🎸 <strong>Soul Guitar</strong> Equipada</li>
+                <li>📦 <strong>4 Frutas Lendárias</strong></li>
+                <li class="alert">⚠️ $237k Belis • 2.7k Frags • Sem CDK</li>
+            </ul>
+            <div class="price-box">
+                <span class="old-price">R$ 120,00</span>
+                <span class="new-price">R$ 100,00</span>
+            </div>
+            <button id="main-buy-btn" class="btn-primary">FINALIZAR COMPRA</button>
+            <div id="payment-area" class="payment-section" style="display: none;">
+                <h3>Pagamento via PIX</h3>
+                <p class="step">1. Escaneie o QR Code ou copie o código:</p>
+                <div id="qrcode"></div>
+                <div class="copy-box">
+                    <input type="text" id="pix-code" value="00020126360014br.gov.bcb.pix0114+55219915100475204000053039865406100.005802BR5921Kayke de Souza Soares6009Sao Paulo62240520daqr2271907888069451630403A1" readonly>
+                    <button id="copy-btn">Copiar</button>
+                </div>
+                <p class="step">2. Envie o comprovante para receber os dados:</p>
+                <div class="contact-btns">
+                    <a href="https://wa.me/5521991510047?text=Oi+Kayke!+Fiz+o+PIX+da+conta+Kitsune.+Segue+o+comprovante." target="_blank" class="btn-wa">WhatsApp</a>
+                    <a href="https://www.instagram.com/vzkay_ke" target="_blank" class="btn-ig">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
